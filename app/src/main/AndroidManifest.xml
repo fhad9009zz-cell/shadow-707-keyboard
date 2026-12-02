@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.VIBRATE" />
 
     <application
-        android:label="Shadow 707"
+        android:label="كيبورد الظلال 707 الملكي"
         android:icon="@android:drawable/sym_def_app_icon">
 
         <service
             android:name=".ShadowKeyboardService"
-            android:label="💜 Shadow 707 Keyboard ⚔️"
+            android:label="كيبورد الظلال 707 الملكي ⚔️"
             android:permission="android.permission.BIND_INPUT_METHOD"
             android:exported="true">
             <intent-filter>
